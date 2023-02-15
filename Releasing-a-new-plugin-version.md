@@ -4,7 +4,7 @@ The automation depends on the `CERTIFICATE_CHAIN`, `PRIVATE_KEY`, `PRIVATE_KEY_P
 
 
 1. Update the `pluginVersion` property in `gradle.properties`
-2. Update `CHANGELOG.md`. Change the `[Unreleased]` version to `[$version]` (including the square brackets) where `$version` is the version you're releasing. 
+2. Update `CHANGELOG.md`. Change the `[Unreleased]` version to `[$version]` (including the square brackets) where `$version` is the version you're releasing, and add an empty `[Unreleased]` section. See https://github.com/smallrye/smallrye-graphql-client-intellij-plugin/pull/9 for example
 3. Create a git tag for the version and push it
 4. Create a release (using the GitHub release mechanism)
 5. Creating a release triggers the release workflow, so check https://github.com/smallrye/smallrye-graphql-client-intellij-plugin/actions/workflows/release.yml to see if it goes through
